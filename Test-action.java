@@ -16,4 +16,4 @@ public class OddEven {
         sc.close();
     }
 }
-
+asdfg
